@@ -1,0 +1,713 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: rgb(252, 252, 252);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+@font-face {
+    font-family: 'Pacifico';
+    src: url('./fonts/Pacifico/Pacifico-Regular.ttf');
+}
+
+@font-face {
+    font-family: 'JejuMyeongjo';
+    src: url('./fonts/JejuMyeongjo.ttf');
+}
+
+.container {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    background-color: rgb(242, 242, 245);
+}
+
+/* Хедер */
+.main_header {
+    width: 100%;
+    min-height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 80px;
+}
+
+.main_header nav > a img {
+    width: 110px;
+    height: 110px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+}
+
+.navigation {
+    display: flex;
+    gap: 45px;
+    font-size: 24px;
+    font-family: JejuMyeongjo;
+}
+
+.navigation a {
+    color: #333;
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    color: rgba(200, 100, 140, 1);
+}
+
+.pfone {
+    display: flex;
+    gap: 16px;
+    font-size: 24px;
+    align-items: center;
+    color: #333;
+}
+
+.pfone a {
+    color: #333;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.pfone a:hover {
+    color: rgba(200, 100, 140, 1);
+}
+
+.pfone img,
+.social img {
+    width: 32px;
+    height: 32px;
+    transition: transform 0.3s ease;
+}
+
+.pfone img:hover,
+.social img:hover {
+    transform: scale(1.2);
+}
+
+.social {
+    display: flex;
+    gap: 16px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Перший екран */
+.first_screen {
+    width: 100%;
+    min-height: 628px;
+    display: flex;
+    align-items: stretch;
+}
+
+.background1 {
+    flex: 0 0 auto;
+}
+
+.background1 img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.central_screen {
+    flex: 1;
+    min-height: 628px;
+    background-color: rgba(250, 231, 217, 1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 32px 24px;
+}
+
+.central_title {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.first_title {
+    font-size: clamp(44px, 6.5vw, 96px);
+    font-weight: 400;
+    font-family: Pacifico;
+    color: rgb(31, 26, 26);
+    margin: 0;
+    line-height: 1.2;
+}
+
+.second_title {
+    font-size: clamp(20px, 2.5vw, 32px);
+    font-family: JejuMyeongjo;
+    color: rgb(31, 26, 26);
+    margin: 20px 0;
+}
+
+.subtitle {
+    font-family: "Pacifico";
+    font-weight: 400;
+    font-size: clamp(26px, 3vw, 40px);
+    color: rgb(31, 26, 26);
+    margin: 0;
+    text-align: center;
+}
+
+.button {
+    width: 150px;
+    height: 150px;
+    padding: 20px 12px;
+    border-radius: 50%;
+    background-color: rgba(229, 142, 163, 1);
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 6px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    margin: 40px 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.button_p {
+    font-size: 22px;
+    font-family: JejuMyeongjo;
+    color: rgb(31, 26, 26);
+    font-weight: 400;
+    line-height: 1.25;
+    text-align: center;
+    margin: 0;
+}
+
+.arrow_down {
+    width: 36px;
+    height: 36px;
+}
+
+.button:hover {
+    background-color: rgba(200, 100, 140, 1);
+    transform: scale(1.08);
+}
+
+/* Оберіть свій смак */
+.taste {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 80px;
+}
+
+.block_taste {
+    display: flex;
+    gap: 40px;
+    margin-top: 70px;
+    margin-bottom: 48px;
+}
+
+.box_taste {
+    flex: 1;
+}
+
+.img_taste {
+    border-radius: 100px 100px 0 100px;
+    width: 305px;
+    height: 262px;
+    object-fit: cover;
+    float: left;
+    margin: 0 20px 16px 0;
+    transition: transform 0.3s ease;
+}
+
+.img_taste:hover {
+    transform: scale(1.03);
+}
+
+.cake_taste {
+    font-family: "Pacifico";
+    font-weight: 400;
+    font-size: 32px;
+    color: rgb(31, 26, 26);
+    margin: 0;
+    padding: 0;
+}
+
+.text_taste {
+    font-size: 24px;
+    font-family: JejuMyeongjo;
+    color: rgb(31, 26, 26);
+    padding-top: 24px;
+    line-height: 1.45;
+    clear: both;
+}
+
+/* Види оформлення */
+.design {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 80px;
+}
+
+.fon_design {
+    width: 100%;
+    max-width: 1278px;
+    height: auto;
+    margin: 50px 0;
+}
+
+.pie_design {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.img_design {
+    border-radius: 50px;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin: 0;
+}
+
+/* Як зробити замовлення */
+.order {
+    background-image: url(./img/order/order.png);
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    margin: 80px;
+    padding: 48px 72px;
+    display: flex;
+    flex-direction: column;
+    max-width: 1280px;
+    box-shadow: 5px 5px 10px rgb(99, 97, 97);
+}
+
+.subtitle_order {
+    font-family: "Pacifico";
+    font-weight: 400;
+    font-size: clamp(26px, 3vw, 40px);
+    color: rgb(31, 26, 26);
+    margin: 0 0 28px;
+    text-align: center;
+}
+
+.li_order {
+    font-family: "Pacifico";
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 1.5;
+    color: rgb(31, 26, 26);
+    margin: 0;
+    padding-left: 32px;
+}
+
+.li_order li {
+    margin-bottom: 12px;
+}
+
+/* Доставка */
+.delivery {
+    margin: 80px;
+}
+
+.subtitle_delivery {
+    font-family: "Pacifico";
+    font-weight: 400;
+    font-size: clamp(28px, 3vw, 40px);
+    color: rgb(31, 26, 26);
+    margin: 0 0 32px;
+    text-align: center;
+}
+
+.flex_delivery {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.delivery_1 {
+    flex: 1;
+    max-width: 550px;
+    min-height: 143px;
+    border-radius: 50px;
+    box-shadow: 5px 5px 10px rgb(99, 97, 97);
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #fff;
+}
+
+.delivery_1 p {
+    font-family: JejuMyeongjo;
+    font-weight: 400;
+    font-size: 32px;
+    text-align: center;
+    color: rgb(31, 26, 26);
+    margin: 6px 0;
+}
+
+/* Вибір смаколиків на різні свята */
+.type_sweets {
+    margin: 80px;
+    text-align: center;
+}
+
+.mane_type_sweets {
+    background-image: url(./img/order/mane_type_sweets.png);
+    background-size: cover;
+    background-position: right center;
+    font-family: JejuMyeongjo;
+    font-weight: 400;
+    font-size: 28px;
+    text-align: left;
+    color: rgb(31, 26, 26);
+    box-shadow: 5px 5px 10px rgb(99, 97, 97);
+    line-height: 1.55;
+    padding: 32px 420px 40px 32px;
+}
+
+.p_type_sweets {
+    margin: 0 0 24px;
+}
+
+.li_type_sweets {
+    margin: 0;
+    padding-left: 28px;
+}
+
+.li_type_sweets li {
+    margin-bottom: 12px;
+}
+
+.span_type_sweets {
+    font-family: "Pacifico";
+}
+
+/* Створіть свій унікальний десерт */
+.unique {
+    margin: 80px;
+    text-align: center;
+}
+
+.p_unique,
+.li_unique {
+    font-family: JejuMyeongjo;
+    font-weight: 400;
+    font-size: 28px;
+    text-align: left;
+    color: rgb(31, 26, 26);
+    line-height: 1.55;
+}
+
+.li_unique li {
+    margin-bottom: 12px;
+}
+
+/* Футер */
+footer {
+    background-image: url(./img/order/footer.png);
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+.foter_main {
+    padding: 45px 80px;
+    text-align: left;
+}
+
+.footer_logo {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+.footer_logo img {
+    width: 110px;
+    height: 110px;
+}
+
+.footer_title h1 {
+    font-size: clamp(30px, 4vw, 48px);
+    font-family: Pacifico;
+    font-weight: 400;
+    margin: 0;
+}
+
+.footer_title h3 {
+    font-size: 16px;
+    font-family: JejuMyeongjo;
+    font-weight: 400;
+    margin: 6px 0 0 0;
+    padding: 0;
+}
+
+.contacts {
+    font-size: 24px;
+    font-family: JejuMyeongjo;
+    margin-top: 26px;
+}
+
+.contacts p {
+    margin: 0;
+    font-size: 24px;
+    font-family: JejuMyeongjo;
+}
+
+.pfone_links {
+    display: flex;
+    gap: 16px;
+    margin-top: 18px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.pfone_links img,
+.social_links img {
+    width: 32px;
+    height: 32px;
+}
+
+.social_links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.social_links a {
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    font-family: JejuMyeongjo;
+}
+
+/* ===== АДАПТИВНІСТЬ ===== */
+
+/* Ноутбуки та невеликі монітори */
+@media (max-width: 1200px) {
+    .main_header {
+        padding: 12px 32px;
+    }
+    .navigation {
+        gap: 24px;
+        font-size: 20px;
+    }
+    .pfone {
+        font-size: 20px;
+        gap: 12px;
+    }
+    .taste, .design, .order, .delivery, .type_sweets, .unique {
+        margin: 56px 32px;
+    }
+    .mane_type_sweets {
+        padding: 28px 32px;
+        background-color: rgba(250, 231, 217, 0.85);
+        background-blend-mode: lighten;
+    }
+    .foter_main {
+        padding: 40px 32px;
+    }
+}
+
+/* Планшети */
+@media (max-width: 992px) {
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px 28px;
+    }
+    .main_header nav > a img {
+        width: 84px;
+        height: 84px;
+    }
+    .background1 {
+        display: none;
+    }
+    .first_screen,
+    .central_screen {
+        min-height: 480px;
+    }
+    .block_taste {
+        flex-direction: column;
+        gap: 40px;
+        margin: 36px 0;
+    }
+    .order {
+        padding: 36px 28px;
+    }
+    .li_order {
+        font-size: 24px;
+    }
+    .flex_delivery {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .delivery_1 {
+        width: 100%;
+        min-height: auto;
+        border-radius: 30px;
+    }
+    .delivery_1 p {
+        font-size: 26px;
+    }
+    .mane_type_sweets,
+    .p_unique,
+    .li_unique {
+        font-size: 22px;
+    }
+}
+
+/* Смартфони */
+@media (max-width: 600px) {
+    .main_header {
+        padding: 12px 16px;
+    }
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+        font-size: 18px;
+    }
+    .pfone {
+        font-size: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .first_screen,
+    .central_screen {
+        min-height: 400px;
+        padding: 24px 16px;
+    }
+    .button {
+        width: 126px;
+        height: 126px;
+        margin: 24px 0;
+    }
+    .button_p {
+        font-size: 17px;
+    }
+    .arrow_down {
+        width: 28px;
+        height: 28px;
+    }
+    .taste, .design, .order, .delivery, .type_sweets, .unique {
+        margin: 36px 16px;
+    }
+    .box_taste {
+        text-align: center;
+    }
+    .img_taste {
+        float: none;
+        margin: 0 auto 16px;
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        aspect-ratio: 305 / 262;
+        border-radius: 60px 60px 0 60px;
+    }
+    .cake_taste {
+        font-size: 26px;
+    }
+    .text_taste {
+        font-size: 18px;
+        padding-top: 12px;
+    }
+    .fon_design {
+        margin: 24px 0;
+    }
+    .pie_design {
+        gap: 8px;
+        margin-bottom: 8px;
+    }
+    .img_design {
+        border-radius: 16px;
+    }
+    .order {
+        padding: 24px 16px;
+    }
+    .li_order {
+        font-size: 18px;
+        padding-left: 22px;
+    }
+    .delivery_1 p {
+        font-size: 20px;
+    }
+    .mane_type_sweets {
+        padding: 20px 16px;
+        font-size: 18px;
+    }
+    .p_unique,
+    .li_unique {
+        font-size: 18px;
+    }
+    .li_type_sweets,
+    .li_unique {
+        padding-left: 20px;
+    }
+    .foter_main {
+        padding: 32px 16px;
+        text-align: center;
+    }
+    .footer_logo {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .footer_logo img {
+        width: 80px;
+        height: 80px;
+    }
+    .contacts,
+    .contacts p,
+    .social_links a {
+        font-size: 18px;
+    }
+    .pfone_links {
+        justify-content: center;
+    }
+    .social_links {
+        align-items: center;
+    }
+}
